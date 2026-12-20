@@ -13,7 +13,7 @@ Both run as TypeScript on Cloudflare Workers (Next.js, D1, Drizzle), built spec-
 
 - **Code decides, the model reads.** The LLM only turns unstructured filings, disclosures and news into structured answers. Scoring, arithmetic and risk propagation are deterministic code, so every rating can be traced and re-run.
 - **Questions, not essays.** Instead of free-form generation, each document gets a fixed set of yes/no and multiple-choice questions with probabilities. Code applies the cut-offs, which keeps outputs auditable and token counts small.
-- **Only what needs judgment.** Routine filings are settled by rules before any model call. Status checks read headlines and snippets, not whole articles, and each article is asked about once.
+- **Only what needs judgment.** Only the filing types that carry risk news (8-Ks and late-filing notices) reach the model; everything else is handled by rules. Status checks read headlines and snippets, not whole articles, and each article is asked about once.
 - **Measured before it ships.** A labeled evaluation set of real 8-K filings gates every rubric change (54 of 57 correct, zero false alarms), with answers cached so re-tuning costs nothing.
 - **Cheap at scale.** Rating a full year of S&P 500 8-K filings (about 6,400 documents) costs about **$2**. Checking ongoing incidents against the news costs under **$1 a month**.
 - **Fails safe and visibly.** Feature switches, dry runs before production writes, automatic retries, a circuit breaker that stops after repeated failures, rule-based fallbacks, and a count of anything that may have been missed.
