@@ -35,6 +35,7 @@ Both run as TypeScript on Cloudflare Workers (Next.js, D1, Drizzle), built spec-
 - **Elsevier** (2014 to now): led the launch of **Sherpath AI**, a conversational learning platform for nursing students and faculty, and AI item generation in the assessment authoring platform. Moved teams to spec-driven, AI-assisted delivery. Earlier, led Clinical Solutions mobile and built **ClinicalKey for iOS**.
 - **Penn Mutual** (2002 to 2014): enterprise architect and lead security architect for core business systems.
 - **Bank One** (1998 to 2002): application architect for the credit card website, including Verified by Visa and partner single sign-on.
+- Inventor on **[US Patent 10,817,582](https://patents.google.com/patent/US10817582B2/en)** (2020): augmented-reality learning links for printed books, read with a phone camera.
 - Technical reviewer for *Mule in Action, Second Edition* (Manning).
 
 **Focus:** AI content authoring · agentic workflows · spec-driven development · TypeScript · Cloudflare
