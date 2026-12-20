@@ -9,14 +9,13 @@ Engineering leader who still ships. By day I'm **Director of Software Engineerin
 
 Both run as TypeScript on Cloudflare Workers (Next.js, D1, Drizzle), built spec-first with AI-assisted development. AI reads the messy text; deterministic rules make the calls.
 
-#### Using LLMs cheaply and verifiably
+#### From a general LLM to a decision LLM
 
-- **Code decides, the model reads.** The LLM only turns unstructured filings, disclosures and news into structured answers. Scoring, arithmetic and risk propagation are deterministic code, so every rating can be traced and re-run.
-- **Questions, not essays.** Instead of free-form generation, each document gets a fixed set of yes/no and multiple-choice questions with probabilities. Code applies the cut-offs, which keeps outputs auditable and token counts small.
-- **Only what needs judgment.** Only the filing types that carry risk news (8-Ks and late-filing notices) reach the model; everything else is handled by rules. Status checks read headlines and snippets, not whole articles, and each article is asked about once.
-- **Measured before it ships.** A labeled evaluation set of real 8-K filings gates every rubric change (54 of 57 correct, zero false alarms), with answers cached so re-tuning costs nothing.
-- **Cheap at scale.** Rating a full year of S&P 500 8-K filings (about 6,400 documents) costs about **$2**. Checking ongoing incidents against the news costs under **$1 a month**.
-- **Fails safe and visibly.** Feature switches, dry runs before production writes, automatic retries, a circuit breaker that stops after repeated failures, rule-based fallbacks, and a count of anything that may have been missed.
+I started by giving a general-purpose model the filing and asking it to pull out what mattered. It worked, but I couldn't always explain why something came back rated high, and I was paying for a lot of reading.
+
+I moved to a decision model. It answers a short, fixed set of questions about each document with a probability for each, and my code makes the call. Before switching, I hand-labeled a set of real filings and tuned against it until the false alarms were gone.
+
+Now a full year of S&P 500 filings costs about $2 to rate, and when something gets flagged I can show exactly why.
 
 #### Latest releases
 
