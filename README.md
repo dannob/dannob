@@ -20,11 +20,11 @@ Now a full year of S&P 500 filings costs about $2 to rate, and when something ge
 #### Latest releases
 
 <!-- releases:start -->
-- **HoldingsRisk** · Dec 20, 2026 · [Faster pages](https://faintsignallabs.com/releases/#holdingsrisk-28)
-- **CostCatchr** · Dec 19, 2026 · [More dependable updates](https://faintsignallabs.com/releases/#costcatchr-77)
-- **HoldingsRisk** · Dec 19, 2026 · [Live SEC updates restored](https://faintsignallabs.com/releases/#holdingsrisk-27)
-- **HoldingsRisk** · Dec 19, 2026 · [Ongoing incidents rechecked automatically](https://faintsignallabs.com/releases/#holdingsrisk-26)
-- **HoldingsRisk** · Dec 19, 2026 · [Plain-English filing summaries](https://faintsignallabs.com/releases/#holdingsrisk-25)
+- **HoldingsRisk** · Dec 24, 2026 · [Website security in plain words](https://faintsignallabs.com/releases/#holdingsrisk-62)
+- **HoldingsRisk** · Dec 24, 2026 · [A clearer overview](https://faintsignallabs.com/releases/#holdingsrisk-61)
+- **HoldingsRisk** · Dec 24, 2026 · [Plain risk status across the site](https://faintsignallabs.com/releases/#holdingsrisk-60)
+- **HoldingsRisk** · Dec 24, 2026 · [Website security at a glance](https://faintsignallabs.com/releases/#holdingsrisk-59)
+- **HoldingsRisk** · Dec 24, 2026 · [Clearer company pages](https://faintsignallabs.com/releases/#holdingsrisk-57)
 
 [All releases](https://faintsignallabs.com/releases/) · [RSS](https://faintsignallabs.com/feed.xml)
 <!-- releases:end -->
