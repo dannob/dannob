@@ -20,11 +20,11 @@ Now a full year of S&P 500 filings costs about $2 to rate, and when something ge
 #### Latest releases
 
 <!-- releases:start -->
+- **HoldingsRisk** · Dec 27, 2026 · [DNS and API security gaps by market sector](https://faintsignallabs.com/releases/#holdingsrisk-87)
+- **HoldingsRisk** · Dec 27, 2026 · [DNS and API security checks on company pages](https://faintsignallabs.com/releases/#holdingsrisk-86)
+- **HoldingsRisk** · Dec 27, 2026 · [Nasdaq-100 added](https://faintsignallabs.com/releases/#holdingsrisk-79)
+- **HoldingsRisk** · Dec 27, 2026 · [Updates now show when things really happened](https://faintsignallabs.com/releases/#holdingsrisk-78)
 - **HoldingsRisk** · Dec 26, 2026 · [Your own companies now show their full status](https://faintsignallabs.com/releases/#holdingsrisk-77)
-- **HoldingsRisk** · Dec 26, 2026 · [Ask an AI assistant about your companies' risks](https://faintsignallabs.com/releases/#holdingsrisk-76)
-- **HoldingsRisk** · Dec 25, 2026 · [Clearer label for write-downs](https://faintsignallabs.com/releases/#holdingsrisk-71)
-- **HoldingsRisk** · Dec 25, 2026 · [Alerts from quarterly and annual reports](https://faintsignallabs.com/releases/#holdingsrisk-69)
-- **HoldingsRisk** · Dec 25, 2026 · [More breached companies in Sector Health](https://faintsignallabs.com/releases/#holdingsrisk-67)
 
 [All releases](https://faintsignallabs.com/releases/) · [RSS](https://faintsignallabs.com/feed.xml)
 <!-- releases:end -->
