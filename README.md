@@ -20,11 +20,11 @@ Now a full year of S&P 500 filings costs about $2 to rate, and when something ge
 #### Latest releases
 
 <!-- releases:start -->
+- **HoldingsRisk** · Jan 1, 2027 · [Examples no longer stick to your search](https://faintsignallabs.com/releases/#holdingsrisk-123)
 - **HoldingsRisk** · Dec 30, 2026 · [Search from the home page](https://faintsignallabs.com/releases/#holdingsrisk-112)
 - **HoldingsRisk** · Dec 27, 2026 · [DNS and API security gaps by market sector](https://faintsignallabs.com/releases/#holdingsrisk-87)
 - **HoldingsRisk** · Dec 27, 2026 · [DNS and API security checks on company pages](https://faintsignallabs.com/releases/#holdingsrisk-86)
 - **HoldingsRisk** · Dec 27, 2026 · [Nasdaq-100 added](https://faintsignallabs.com/releases/#holdingsrisk-79)
-- **HoldingsRisk** · Dec 27, 2026 · [Updates now show when things really happened](https://faintsignallabs.com/releases/#holdingsrisk-78)
 
 [All releases](https://faintsignallabs.com/releases/) · [RSS](https://faintsignallabs.com/feed.xml)
 <!-- releases:end -->
